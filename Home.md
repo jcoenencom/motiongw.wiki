@@ -5,3 +5,5 @@ This is an implementation of motionblind module for FHEM, using motion-blinds py
 It needs the motiongw module to be installed (perhaps in the future both will be merged into a single module).
 
 # Installation
+
+to be continued

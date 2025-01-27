@@ -82,5 +82,5 @@ The Motion Blinds API uses a 16 character key that can be retrieved from the off
 
 ![App display](https://raw.githubusercontent.com/starkillerOG/motion-blinds/main/pictures/Motion_App__get_key_1.jpg)
 
-Please note that "-" characters need to be included in the key when providing it to this library. The key needs to be simular to "12ab345c-d67e-8f"
+Please note that "-" characters need to be included in the key when providing it to this library. The key needs to be similar to "12ab345c-d67e-8f" without this key no communication is possible with the gateway.
 

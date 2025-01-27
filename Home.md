@@ -6,9 +6,7 @@ It is needed by the motionblinds module (perhaps in the future both will be merg
 
 # Installation
 
-A friend of mine has BREL motors that are controlable by Homeassistant and would like his fhem instance to pilot them as well. 
-
-The motors are connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) and a library alread exist in python (the one used by homeassistant)
+The motors are supposedly connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) or a [CMD-01 or 03 from Coulisse](https://support.motionblinds.com/motionblinds-wi-fi-bridge-cmd-01) and a library alread exist in python (the one used by homeassistant)
 
 [motion-blinds library](https://github.com/starkillerOG/motion-blinds)
 

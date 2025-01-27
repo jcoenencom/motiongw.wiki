@@ -21,7 +21,7 @@ Update the init.py of the library ...
 Add the followig line at the end of the imports
 
             from .motion_blinds import MotionBlind
-This is to be able t use the sim mode, that needs to create a fake blind instance.
+This is to be able to use the sim mode, that needs to create a fake blind instance.
 
 # Install fhempy
 
@@ -45,9 +45,9 @@ In fhem's command line do:
     
     define fhempy_local BindingsIo fhempy
 
-### Installation of motionblind library in fhem python environement
+### Installation of motionblind library in fhem python environment
 
-In orer to include the library do the following in a terminal, the first line defines the virtual python environement, the se'cond installs the library in it.
+In orer to include the library do the following in a terminal, the first line defines the virtual python environement, the second installs the library into it.
 
     source /opt/fhem/.fhempy/fhempy_venv/bin/activate
     
@@ -55,10 +55,14 @@ In orer to include the library do the following in a terminal, the first line de
 
 ### install the fhempy module
 
-To install the module, download motionblinds [master.zip](https://github.com/jcoenencom/motionblind) from github (the green <> CODE button on the top right, select Download ZIP) and unzip it
-Rename the directory to motionblinds
+To install the module, 
+### download motiongw [master.zip](https://github.com/jcoenencom/motiongw/archive/refs/heads/main.zip)
+### download motionblinds [master.zip](https://github.com/jcoenencom/motionblinds/archive/refs/heads/main.zip)
 
- mv motionblind-master motionblinds
+from github (the green <> CODE button on the top right, select Download ZIP) and unzip it
+
+Rename the directories to motiongw and motionblinds
+`mv motiongw-main motionmain` and `mv motion blinds-main moionblinds`
 
 and copy the directory to fhempy libs and update the access rights
 

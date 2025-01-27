@@ -72,8 +72,9 @@ The module should normally come up.
 
 in fhem command line
 
-define mgw motiongw `gateway IP addresse` `gateway key`
+define mgw motiongw `gateway IP address` `gateway key`
 
+The gateway IP address is what it stands for.
 The gateway key can be obtained using the IOS/Android APP used to setup the gateway
 
 ### Retrieving Key

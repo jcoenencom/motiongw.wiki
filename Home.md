@@ -67,3 +67,20 @@ and copy the directory to fhempy libs and update the access rights
     sudo chgrp -R dialout /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motionblinds
 
 The module should normally come up.
+
+# define a motion gateway instance within fhem
+
+in fhem command line
+
+define mgw motiongw <gateway IP addresse> <gateway key>
+
+The gateway key can be obtained using the IOS/Android APP used to setup the gateway
+
+### Retrieving Key
+
+The Motion Blinds API uses a 16 character key that can be retrieved from the official "Motion Blinds" app for [Ios](https://apps.apple.com/us/app/motion-blinds/id1437234324) or [Android](https://play.google.com/store/apps/details?id=com.coulisse.motion). Open the app, click the 3 dots in the top right corner, go to "settings", go to "Motion APP About", Please quickly tap this "Motion APP About" page 5 times, a popup will apear that gives you the key.
+
+alt text alt text
+
+Please note that "-" characters need to be included in the key when providing it to this library. The key needs to be simular to "12ab345c-d67e-8f"
+

@@ -62,15 +62,18 @@ To install the module,
 from github (the green <> CODE button on the top right, select Download ZIP) and unzip it
 
 Rename the directories to motiongw and motionblinds
-`mv motiongw-main motionmain` and `mv motion blinds-main moionblinds`
+`mv motiongw-main motiongw` and `mv motionblinds-main moionblinds`
 
 and copy the directory to fhempy libs and update the access rights
 
-    sudo cp -r motionblinds /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motionblinds
-    sudo chown -R fhem /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motionblinds
-    sudo chgrp -R dialout /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motionblinds
+    `sudo cp -r motiongw /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motiongw`
+    `sudo cp -r motionblinds /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motionblinds`
+    `sudo chown -R fhem /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motion*`
+    `sudo chgrp -R dialout /opt/fhem/.fhempy/fhempy_venv/lib/python3.11/site-packages/fhempy/lib/motion*`
 
-The module should normally come up.
+Restart fhem via its command line `shutdown restart` or restarting the fhempy server
+
+The module should normally be available.
 
 # define a motion gateway instance within fhem
 
@@ -90,3 +93,5 @@ The Motion Blinds API uses a 16 character key that can be retrieved from the off
 Please note that "-" characters need to be included in the key when providing it to this library. The key needs to be similar to "12ab345c-d67e-8f" without this key no communication is possible with the gateway.
 
 In order to get the blinds managed by the gateway, the module [motionblind](https://github.com/jcoenencom/motionblinds) has to be installed
+
+Once the device is ready, select set scan to interrogate the gateway and get its blinds, the blinds are automatically created and displayed in fhempy's room

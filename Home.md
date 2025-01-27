@@ -6,11 +6,11 @@ It is needed by the motionblinds module (perhaps in the future both will be merg
 
 # Installation
 
-The motors are supposedly connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) or a [CMD-01 or 03 from Coulisse](https://support.motionblinds.com/motionblinds-wi-fi-bridge-cmd-01) and a library alread exist in python (the one used by homeassistant)
+The motors are supposedly connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) or a [CMD-01 or 03 from Coulisse](https://support.motionblinds.com/motionblinds-wi-fi-bridge-cmd-01) and a library alread exist in python (the one used by homeassistant). In order to test the system, I purchased the CMD-01 which is available at DIY stores (at least in Belgium and the Netherlands), and a blind Kit CMD-02 P
 
-[motion-blinds library](https://github.com/starkillerOG/motion-blinds)
+The python [motion-blinds library](https://github.com/starkillerOG/motion-blinds) necessary to address the gateway.
 
-In order to use python code in fhem the [fhempy](https://github.com/fhempy/fhempy/tree/master) module has to be installed:
+In order to use python code in [fhem](https://fhem.de) the [fhempy](https://github.com/fhempy/fhempy/tree/master) module has to be installed:
 
 Update the init.py of the library ...
 
@@ -19,6 +19,7 @@ Update the init.py of the library ...
 Add the followig line at the end of the imports
 
             from .motion_blinds import MotionBlind
+This is to be able t use the sim mode, that needs to create a fake blind instance.
 
 # Install fhempy
 

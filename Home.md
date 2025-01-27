@@ -8,7 +8,7 @@ It is needed by the motionblinds module (perhaps in the future both will be merg
 
 ## fhem is supposed to be already installed and updated.
 
-The motors are supposedly connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) or a [CMD-01 or 03 from Coulisse](https://support.motionblinds.com/motionblinds-wi-fi-bridge-cmd-01) and a library alread exist in python (the one used by homeassistant). In order to test the system, I purchased the CMD-01 which is available at DIY stores (at least in Belgium and the Netherlands), and a blind Kit CMD-02 P
+The motors are supposedly connected through a [BREL HUB](https://www.brel-home.nl/nl/pro/producten/smart-home/353/hub-03) (ethernet/RF) or a [CMD-01 or 03 from Coulisse](https://support.motionblinds.com/motionblinds-wi-fi-bridge-cmd-01) and a library already existing in python (the one used by homeassistant). In order to test the system, I purchased the CMD-01 which is available at DIY stores (at least in Belgium and the Netherlands), and a blind Kit CMD-02 P
 
 The python [motion-blinds library](https://github.com/starkillerOG/motion-blinds) necessary to address the gateway.
 

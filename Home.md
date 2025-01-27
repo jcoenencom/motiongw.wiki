@@ -85,3 +85,4 @@ The Motion Blinds API uses a 16 character key that can be retrieved from the off
 
 Please note that "-" characters need to be included in the key when providing it to this library. The key needs to be similar to "12ab345c-d67e-8f" without this key no communication is possible with the gateway.
 
+In order to get the blinds managed by the gateway, the module [motionblind](https://github.com/jcoenencom/motionblinds) has to be installed

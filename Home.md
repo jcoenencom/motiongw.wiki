@@ -95,3 +95,5 @@ Please note that "-" characters need to be included in the key when providing it
 In order to get the blinds managed by the gateway, the module [motionblind](https://github.com/jcoenencom/motionblinds) has to be installed
 
 Once the device is ready, select set scan to interrogate the gateway and get its blinds, the blinds are automatically created and displayed in fhempy's room
+![Gateway Scan](https://github.com/jcoenencom/motiongw/blob/main/images/gw%20scan.png)
+
